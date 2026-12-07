@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexble Box</title>
+    <style>
+        div#container {
+            background-color: lightsalmon;
+            display: flex;
+            flex-flow: column nowrap;
+            align-items: center;
+        }
+        div.contain {
+            display: flex;
+            
+        }
+        div.item {
+            background-color: lightblue;
+            border: 1px solid black;
+            text-align: center;
+            
+            padding: 10px;
+        }
+        
+        #conteudo2{
+            width: 900px;
+        }
+        #conteudo3{
+            width: 400px;
+        }
+
+        #conteudo1 #n1{
+            /*
+            flex-grow: 0
+            flex-shrink: 0
+            flex-basis: 200px
+            */
+            flex: 0 0 200px;
+        }
+        #conteudo1 #n2{
+            flex: 0 0 200px;
+        }
+        #conteudo1 #n3{
+            flex: 0 0 200px;
+        }
+
+
+        #conteudo2 #n1{
+            flex: 0 0 150px;
+        }
+        #conteudo2 #n2{
+            flex: 2 0 150px;
+        }
+        #conteudo2 #n3{
+            flex: 1 0 150px;
+        }
+
+
+        #conteudo3 #n1{
+            flex: 0 1 200px;
+        }
+        #conteudo3 #n2{
+            flex: 0 0 200px;
+        }
+        #conteudo3 #n3{
+            flex: 0 2 200px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="conteudo1" class="contain">
+            <div class="item" id="n1">1</div>
+            <div class="item" id="n2">2</div>
+            <div class="item" id="n3">3</div>
+        </div>
+        <div id="conteudo2" class="contain">
+            <div class="item" id="n1">1</div>
+            <div class="item" id="n2">2</div>
+            <div class="item" id="n3">3</div>
+        </div>
+        <div id="conteudo3" class="contain">
+            <div class="item" id="n1">1</div>
+            <div class="item" id="n2">2</div>
+            <div class="item" id="n3">3</div>
+        </div>
+    </div>
+</body>
+</html>

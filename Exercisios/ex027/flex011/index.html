@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexble Box</title>
+    <style>
+        div#container {
+            background-color: lightsalmon;
+            display: flex;
+            flex-flow: column nowrap;
+            align-items: center;
+        }
+        div.contain {
+            display: flex;
+            
+            
+        }
+        div.item {
+            background-color: lightblue;
+            border: 1px solid black;
+            text-align: center;
+            flex-shrink: 1;
+            flex-grow: 1;
+            padding: 10px;
+        }
+        
+        #conteudo2{
+            width: 900px;
+        }
+        #conteudo3{
+            width: 400px;
+        }
+
+        #conteudo1 #n1{
+            flex-basis: 200px;
+            flex-shrink: 0;
+            flex-grow: 0;
+        }
+        #conteudo1 #n2{
+            flex-basis: 200px;
+            flex-shrink: 0;
+            flex-grow: 0;
+        }
+        #conteudo1 #n3{
+            flex-basis: 200px;
+            flex-shrink: 0;
+            flex-grow: 0;
+        }
+
+
+        #conteudo2 #n1{
+            flex-basis: 150px;
+            flex-shrink: 0;
+            flex-grow: 0;
+        }
+        #conteudo2 #n2{
+            flex-basis: 150px;
+            flex-shrink: 0;
+            flex-grow: 2;
+        }
+        #conteudo2 #n3{
+            flex-basis: 150px;
+            flex-shrink: 0;
+            flex-grow: 1;
+        }
+
+
+        #conteudo3 #n1{
+            flex-basis: 200px;
+            flex-shrink: 1;
+            flex-grow: 0;
+        }
+        #conteudo3 #n2{
+            flex-basis: 200px;
+            flex-shrink: 0;
+            flex-grow: 0;
+        }
+        #conteudo3 #n3{
+            flex-basis: 200px;
+            flex-shrink: 2;
+            flex-grow: 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="conteudo1" class="contain">
+            <div class="item" id="n1">1</div>
+            <div class="item" id="n2">2</div>
+            <div class="item" id="n3">3</div>
+        </div>
+        <div id="conteudo2" class="contain">
+            <div class="item" id="n1">1</div>
+            <div class="item" id="n2">2</div>
+            <div class="item" id="n3">3</div>
+        </div>
+        <div id="conteudo3" class="contain">
+            <div class="item" id="n1">1</div>
+            <div class="item" id="n2">2</div>
+            <div class="item" id="n3">3</div>
+        </div>
+    </div>
+</body>
+</html>
