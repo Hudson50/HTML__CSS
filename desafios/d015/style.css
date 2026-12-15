@@ -1,6 +1,11 @@
 @charset "UTF-8";
 
+body {
+    height: 100vh;
+}
+
 .container {
+    height: 100%;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(10, 30px);
